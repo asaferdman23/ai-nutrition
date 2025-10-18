@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Expo
+.expo/
+.expo-shared/
+
+# SQLite
+*.db
+*.db-journal
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# Python
+venv/
+env/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Testing
+coverage/
